@@ -1,0 +1,30 @@
+{
+  "_comentario": "Configuração da instância atlas-toldos na Evolution API",
+  "_instrucao": "Use os valores do seu .env para substituir os campos marcados",
+
+  "instance": {
+    "name": "atlas-toldos",
+    "integration": "WHATSAPP-BAILEYS"
+  },
+
+  "typebot": {
+    "enabled": true,
+    "url": "https://typebot.io",
+    "typebot": "SEU_BOT_ID_PRINCIPAL",
+    "expire": 20,
+    "keywordFinish": "#sair",
+    "delayMessage": 1000,
+    "unknownMessage": "Desculpe, não entendi. Digite 1 para ver as opções.",
+    "listeningFromMe": false,
+    "triggerType": "keyword",
+    "triggerOperator": "regex",
+    "triggerValue": ".*"
+  },
+
+  "typebot_fora_horario": {
+    "_instrucao": "Configure no painel da Evolution API quando quiser ativar o bot fora do horário",
+    "enabled": false,
+    "typebot": "SEU_BOT_ID_FORA_HORARIO",
+    "triggerType": "all"
+  }
+}

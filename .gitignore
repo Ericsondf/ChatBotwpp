@@ -1,0 +1,12 @@
+# Variáveis de ambiente — NUNCA suba o .env para o GitHub!
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker volumes locais
+data/

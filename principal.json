@@ -1,0 +1,97 @@
+{
+  "_nome": "atlas-toldos-principal",
+  "_instrucao": "Este arquivo documenta o fluxo a ser criado no Typebot (typebot.io). Recrie os blocos abaixo na interface visual.",
+
+  "blocos": [
+    {
+      "id": "start",
+      "tipo": "Start",
+      "descricao": "Bloco de início automático"
+    },
+    {
+      "id": "boas_vindas",
+      "tipo": "Text",
+      "conteudo": "Olá! Seja bem-vindo(a) à *Atlas Toldos* 🏠\n\nSou o assistente virtual da empresa.\n\n*Como posso te ajudar? Digite o número da opção:*"
+    },
+    {
+      "id": "menu",
+      "tipo": "Buttons",
+      "opcoes": [
+        "1️⃣  Solicitar orçamento",
+        "2️⃣  Assistência técnica / manutenção",
+        "3️⃣  Ver modelos e catálogo",
+        "4️⃣  Localização e horários",
+        "5️⃣  Falar com atendente"
+      ]
+    },
+    {
+      "id": "opcao_1_orcamento",
+      "tipo": "Text",
+      "gatilho": "Opção 1 — Solicitar orçamento",
+      "mensagens": [
+        "Ótimo! Para agilizar, me informe:",
+        "• Tipo de toldo (retrátil, fixo, cortina...)",
+        "• Medidas (largura x comprimento)",
+        "• Endereço para visita técnica"
+      ]
+    },
+    {
+      "id": "opcao_1_input",
+      "tipo": "Text Input",
+      "placeholder": "Digite os dados do orçamento aqui..."
+    },
+    {
+      "id": "opcao_1_confirmacao",
+      "tipo": "Text",
+      "conteudo": "Recebemos! Em breve entraremos em contato 😊"
+    },
+    {
+      "id": "opcao_2_manutencao",
+      "tipo": "Text",
+      "gatilho": "Opção 2 — Assistência técnica",
+      "conteudo": "Entendido! Para agendar a manutenção, me informe:\n\n• Descrição do problema\n• Endereço do toldo\n• Melhor dia e horário para visita"
+    },
+    {
+      "id": "opcao_2_input",
+      "tipo": "Text Input",
+      "placeholder": "Descreva o problema e o endereço..."
+    },
+    {
+      "id": "opcao_2_confirmacao",
+      "tipo": "Text",
+      "conteudo": "Anotado! Nossa equipe entrará em contato para confirmar o agendamento ✅"
+    },
+    {
+      "id": "opcao_3_catalogo",
+      "tipo": "Text",
+      "gatilho": "Opção 3 — Catálogo",
+      "conteudo": "Confira nossos modelos:\n\n🔹 *Toldos Retráteis* — motorizados ou manuais\n🔹 *Toldos Fixos* — alumínio ou ferro\n🔹 *Cortinas de Vidro* — para varanda\n🔹 *Pergolados* — com ou sem cobertura\n\nQuer mais detalhes sobre algum modelo?"
+    },
+    {
+      "id": "opcao_4_localizacao",
+      "tipo": "Text",
+      "gatilho": "Opção 4 — Localização",
+      "conteudo": "📍 *Atlas Toldos*\n\nEndereço: [COLOQUE SEU ENDEREÇO AQUI]\n\n🕐 *Horário de atendimento:*\n• Segunda a sexta: 8h às 18h\n• Sábado: 8h às 13h\n\n📍 Google Maps: [COLE O LINK AQUI]"
+    },
+    {
+      "id": "opcao_5_atendente",
+      "tipo": "Text",
+      "gatilho": "Opção 5 — Falar com atendente",
+      "conteudo": "Vou te transferir agora. Um momento... 👤"
+    },
+    {
+      "id": "opcao_5_webhook",
+      "tipo": "Webhook",
+      "instrucao": "Configure o Webhook conforme o arquivo docs/roteiro-completo.md — Passo 16",
+      "url": "http://SEU.IP:8080/message/sendText/atlas-toldos",
+      "method": "POST",
+      "headers": {
+        "apikey": "SUA_AUTHENTICATION_API_KEY"
+      },
+      "body": {
+        "number": "NUMERO_DA_ATENDENTE",
+        "text": "🔔 Novo cliente pedindo atendimento!\nNome: {{pushName}}\nNúmero: {{remoteJid}}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "_nome": "atlas-toldos-fora-horario",
+  "_instrucao": "Crie este bot no Typebot com o nome 'atlas-toldos-fora-horario'. Ele só tem uma mensagem.",
+
+  "blocos": [
+    {
+      "id": "start",
+      "tipo": "Start"
+    },
+    {
+      "id": "mensagem_fora_horario",
+      "tipo": "Text",
+      "conteudo": "Olá! No momento estamos fora do horário de atendimento 🌙\n\n*Atendemos:*\n• Segunda a sexta: 8h às 18h\n• Sábado: 8h às 13h\n\nDeixe sua mensagem que retornaremos assim que possível! ✅"
+    }
+  ],
+
+  "_dica": "Publique este bot e salve o ID (URL após /typebots/). Configure na Evolution API como bot secundário fora do horário."
+}
